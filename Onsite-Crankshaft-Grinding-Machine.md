@@ -1,4 +1,5 @@
 ![Crankshaft Grinding Machine](http://crankshaftgrindingmachine.com/gallery/Crankshaft%20Grinding%20Machine%20without%20pneumatic%20motor%20(3).jpg)
+
 RA Power Solutions developed and manufactured onsite crankshaft grinding and crankshaft polishing machine for repair of any shaft onsite.
 
 Onsite Crankshaft grinding machine is highly recommended for grinding and polishing on site for the following applications:
