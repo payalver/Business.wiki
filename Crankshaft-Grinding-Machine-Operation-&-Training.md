@@ -3,10 +3,8 @@ We understand the significance of training involved in the operation and mainten
 
 The operation training is provided by our engineers at our works or at the client’s site. We always prefer in case the training is provided at the client’s site. The following points are covered during the [operation and maintenance of crankshaft grinding machine](https://crankshaftgrindingmachine.com/crankshaft-grinding-machine-operation-training.php).
 
-I) Safety:
-
-a) Safety is a very vital aspect and technicians are briefed to wear safety glasses, safety gloves, safety shoes, etc.
-
+I) Safety:</br>
+a) Safety is a very vital aspect and technicians are briefed to wear safety glasses, safety gloves, safety shoes, etc.</br>
 b) Keep all parts of the body avail from the moving parts of the grinding machine
 
 II) A brief explanation on main parts of the [crankshaft grinding machine](https://crankshaftgrindingmachine.com/onsite-crankshaft-grinding-machine.php)
