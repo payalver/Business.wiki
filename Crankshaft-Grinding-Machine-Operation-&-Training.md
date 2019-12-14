@@ -1,4 +1,4 @@
-![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/32318436/2182d1aaf55348a48e9365df6505e00f/1.jpg?token-time=1577491200&token-hash=vR6cgaGKEp-NA556e_OhyMNAYdv6lQYtTQjjdskcQXE%3D)
+````![](https://c10.patreonusercontent.com/3/eyJwIjoxfQ%3D%3D/patreon-media/p/post/32318436/2182d1aaf55348a48e9365df6505e00f/1.jpg?token-time=1577491200&token-hash=vR6cgaGKEp-NA556e_OhyMNAYdv6lQYtTQjjdskcQXE%3D)
 We understand the significance of training involved in the operation and maintenance of the crankshaft grinding machine. We ensure that the client’s technicians are thoroughly briefed about the operation and maintenance of the crankshaft grinding machine.
 
 The operation training is provided by our engineers at our works or at the client’s site. We always prefer in case the training is provided at the client’s site. The following points are covered during the [operation and maintenance of crankshaft grinding machine](https://crankshaftgrindingmachine.com/crankshaft-grinding-machine-operation-training.php).
