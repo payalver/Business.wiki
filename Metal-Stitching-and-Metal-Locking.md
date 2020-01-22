@@ -1,0 +1,6 @@
+Metal stitching and metal locking are a crack repair process without generating any heat. In this method of [metal stitching and metal locking](https://metalstitchinglocking.com/), special keys and locks are used for repairing any crack. RA Power Solutions has four decades of experience in extending metal locking, metal stitching, and metal surgery services across the globe. We have a dedicated and experienced team for performing metal stitching and metal locking process.
+
+In the process of metal stitching and metal locking, cracked metal is repaired by drilling and tapping of special pins and then interlocking to stitching pins which results in strong and pressure-tight repair. Repair of broken or damaged casting by the welding process is now completely outdated and not recommended because welding produces a lot of heat and stress that can result in serious damage.
+
+RA Power Solutions have been extending repairs of the damaged engine block, ductile iron, steel, aluminum and all types of cast components by metal surgery process. We have an in-house facility and onsite portable tools and high-quality keys and locks to undertake the [repair of cracks and damage casting](http://rapowersolutions.com/RepairOfBrokenCasting.aspx).
+
