@@ -1,0 +1,8 @@
+RA Power Solutions Pvt. Ltd. is a globally established Onsite Crankshaft Grinding and Mechanical Components Repair Company. All these years we have built up an outstanding reputation for quality work delivered on time and within budget.
+
+We have experience of over three decades in engine repairs and maintenance. While in operations we have repaired over 10,000 crankshafts of Main and Auxiliary engines. We undertake onsite engine repair, maintenance, and overhauling of diesel engines and various other services with a guarantee and have been providing services to companies based in Qatar, Singapore, Maldives, South America, Greece, Indonesia, Dubai, Maldives, Sri Lanka, etc.
+
+We are the leading provider [Onsite Crankshaft Grinding](https://crankshaftgrindingmachine.com/) and Polishing, In situ Turbine Shaft Grinding and Polishing, Rotor Shaft Grinding and Polishing, Crankshaft Repair, In situ Line Boring of Engine Block, Repair of Engine Block by Metal Locking and Metal Stitching, Repair of Crack Steel Casting, Maintenance and Overhauling of Diesel Engine, Audit and Inspection services and trading of marine engine spares like Crankshaft, Connecting Rod, Engine Block, Cylinder Head, Bearing, Cylinder Liner for all major make and model of marine diesel engine, etc. for the worldwide shipping companies, offshore marine installations, industrial plants, and Power stations.
+
+RA Power Solutions is a one-stop-shop for all your problems related to the main and auxiliary engine whether there is a requirement of repair services, the supply of spare parts or consulting services. We have respected all over the world as the most trusted and cost-effective company.
+
