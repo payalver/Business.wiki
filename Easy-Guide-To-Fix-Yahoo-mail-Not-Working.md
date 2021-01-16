@@ -5,6 +5,7 @@ However, there can be specific problems that arise with the [https://contactforh
 **How to Sign in to Yahoo mail account?**
 
 •	The first step is to go to the webpage of Yahoo on any browser, and in the top-right corner, click on the ‘Sign-in’ option. Now, enter your email address in the required field and press ‘Next.’
+
 •	On the next page, enter your password and then click ‘Next.’ Now, you are logged in to your account. You can start sending emails.
 
 **Issues or errors While Logging into Yahoo Mail Account**
