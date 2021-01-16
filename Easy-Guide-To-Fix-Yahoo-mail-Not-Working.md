@@ -12,14 +12,21 @@ However, there can be specific problems that arise with the [Yahoo mail login pa
 
 Some of the general Yahoo sign-in problems you may encounter are mentioned below:
 •	[Yahoo mail not working](https://contactforhelp.com/blog/troubleshooting-ways-to-fix-yahoo-mail-not-working/) / Yahoo mail login is not working
+
 •	Not able to log in on iphone
+
 •	I can’t log in to Yahoo mail
+
 •	Forgot yahoo password
+
 •	Yahoo mail account is locked
+
 •	The username is not correct
+
 •	Yahoo not opening in the browser
 
 **Solutions to common yahoo mail login page errors** 
 
 •	Yahoo Account Locked: If you try to log in to your Yahoo Account several times using incorrect password, then your account will be locked for security purposes. You can try to reaccess it by using the Sign-in helper, or after 12 hours, the security lock will be removed automatically. 
+
 •	Username or Password is Incorrect: It is the most common issue users encounter while logging in to their accounts. The best solution to this is to reset your password. Using the recovery information you have added to your account, you can complete the verification process and set a new password.
