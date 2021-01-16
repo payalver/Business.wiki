@@ -11,6 +11,7 @@ However, there can be specific problems that arise with the [Yahoo mail login pa
 **Issues or errors While Logging into Yahoo Mail Account**
 
 Some of the general Yahoo sign-in problems you may encounter are mentioned below:
+
 •	[Yahoo mail not working](https://contactforhelp.com/blog/troubleshooting-ways-to-fix-yahoo-mail-not-working/) / Yahoo mail login is not working
 
 •	Not able to log in on iphone
