@@ -2,7 +2,7 @@ Yahoo has gained the right amount of popularity over the years, with more than 2
 
 However, there can be specific problems that arise with the [https://contactforhelp.com/yahoo/](Yahoo mail login page). Here, you will find out about the steps to log in to your Yahoo mail account, common issues behind the Yahoo mail login page errors, and how to fix them.
 
-**How to Sign in to Yahoo mail account? **
+**How to Sign in to Yahoo mail account?**
 
 •	The first step is to go to the webpage of Yahoo on any browser, and in the top-right corner, click on the ‘Sign-in’ option. Now, enter your email address in the required field and press ‘Next.’
 •	On the next page, enter your password and then click ‘Next.’ Now, you are logged in to your account. You can start sending emails.
